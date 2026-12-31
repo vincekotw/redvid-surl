@@ -7,13 +7,12 @@
   <title>REDVID | Asistencia técnica informática y telecomunicaciones en La Habana</title>
   <meta name="description" content="REDVID: asistencia técnica informática y telecomunicaciones en La Habana. Planificación y diseño de sistemas, programación, instalación, mantenimiento, recuperación ante desastres y seguridad electrónica. Contacto directo por WhatsApp.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#0b5fff">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="shortcut icon" href="logo.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="logo.svg">
-  
+  <meta name="theme-color" content="#04CCD9">
 
-  <!-- REEMPLAZA vincekotw y redvid-surl -->
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="logo.svg">
+
   <link rel="canonical" href="https://vincekotw.github.io/redvid-surl/">
 
   <!-- Open Graph -->
@@ -41,15 +40,17 @@
     "url": "https://vincekotw.github.io/redvid-surl/",
     "image": "https://vincekotw.github.io/redvid-surl/promocion2.jpg",
     "telephone": "+5353828172",
+    "email": "redvid2023@gmail.com",
     "areaServed": "La Habana, Cuba",
     "address": {
       "@type": "PostalAddress",
-      
+      "streetAddress": "Calle 18 #273, apto 1, e/ Calle 17 y Calle 19",
       "addressLocality": "Plaza de la Revolución, La Habana",
       "addressCountry": "CU"
     },
     "sameAs": [
-      "https://wa.me/5353828172"
+      "https://wa.me/5353828172",
+      "https://www.facebook.com/share/1AXCiTFNYe/"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -70,14 +71,16 @@
 
   <style>
     :root {
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --brand: #0b5fff;
+      --bg: #FEFEFE;
+      --card: #FEFEFE;
+      --text: #1A293E;
+      --muted: #5B6B7C;
+      --brand: #005C71;
+      --accent: #04CCD9;
+      --brand-soft: #E6FAFC;
       --wa: #25d366;
       --wa-dark: #052e16;
-      --border: #e2e8f0;
+      --border: #DCE7EB;
       --radius: 18px;
     }
 
@@ -103,14 +106,14 @@
       position: absolute;
       left: -9999px;
       top: 0;
-      background: #000;
-      color: #fff;
+      background: #1A293E;
+      color: #FEFEFE;
       padding: 10px;
     }
     .skip:focus { left: 10px; z-index: 100; }
 
     .site-header {
-      background: rgba(255,255,255,.9);
+      background: rgba(254,254,254,.92);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
@@ -126,11 +129,26 @@
       padding: 12px 0;
     }
 
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-logo {
+      height: 42px;
+      width: auto;
+      max-width: 120px;
+      object-fit: contain;
+      flex: none;
+      border-radius: 8px;
+    }
+
     .brand {
       font-weight: 800;
       letter-spacing: .02em;
-      color: var(--text);
-      text-decoration: none;
       font-size: 1.1rem;
     }
 
@@ -205,7 +223,7 @@
     }
 
     .btn-secondary {
-      background: #fff;
+      background: var(--card);
       color: var(--text);
       border-color: var(--border);
     }
@@ -215,7 +233,7 @@
       max-height: 540px;
       object-fit: cover;
       border-radius: 24px;
-      box-shadow: 0 18px 45px rgba(15, 23, 42, .14);
+      box-shadow: 0 18px 45px rgba(26, 41, 62, .16);
     }
 
     section { padding: 34px 0; }
@@ -231,6 +249,14 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
     }
 
     .card h3 {
@@ -244,22 +270,36 @@
       font-size: .95rem;
     }
 
+    .card-icon {
+      flex: none;
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+    }
+
+    .card-icon svg {
+      width: 28px;
+      height: 28px;
+      display: block;
+    }
+
     .contact-grid {
       display: grid;
       gap: 20px;
     }
 
-    .contact-box,
     .form-box {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 22px;
       padding: 18px;
-    }
-
-    .contact-box address {
-      font-style: normal;
-      color: var(--muted);
+      max-width: 640px;
+      width: 100%;
+      margin-inline: auto;
     }
 
     .form-box label {
@@ -277,7 +317,7 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       font: inherit;
-      background: #fff;
+      background: #FEFEFE;
       color: var(--text);
     }
 
@@ -291,10 +331,70 @@
     }
 
     footer {
-      padding: 28px 0;
+      padding: 34px 0 24px;
       border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: .9rem;
+      font-size: .92rem;
+      background: var(--card);
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+      font-weight: 800;
+      color: var(--text);
+      font-size: 1.05rem;
+      margin: 0 0 4px;
+    }
+
+    .footer-title {
+      font-weight: 800;
+      color: var(--text);
+      margin: 0 0 8px;
+    }
+
+    footer address {
+      font-style: normal;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: var(--brand);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    .footer-contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+    }
+
+    .footer-contact-list li {
+      margin-bottom: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .footer-contact-list svg {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      margin-top: 2px;
+      color: var(--brand);
+    }
+
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
     }
 
     @media (min-width: 640px) {
@@ -308,8 +408,9 @@
         padding: 56px 0 30px;
       }
 
-      .contact-grid {
-        grid-template-columns: 1fr 1fr;
+      .footer-grid {
+        grid-template-columns: 1.1fr .9fr;
+        align-items: start;
       }
     }
 
@@ -317,14 +418,6 @@
       .header-nav { display: none; }
       .actions .btn { width: 100%; }
     }
-    .brand-logo {
-        height: 42px;
-        width: auto;
-        max-width: 120px;
-        object-fit: contain;
-        flex: none;
-        border-radius: 8px;
-      }
   </style>
 </head>
 
@@ -333,13 +426,17 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <img
-        src="logo.jpg"
-        alt=""
-        class="brand-logo"
-        loading="eager"
-      >
-      <a class="brand" href="#">REDVID</a>
+      <a class="brand-wrap" href="#">
+        <img
+          src="logo.jpg"
+          alt="Logo de REDVID"
+          class="brand-logo"
+          width="120"
+          height="42"
+          loading="eager"
+        >
+        <span class="brand">REDVID</span>
+      </a>
       <nav class="header-nav" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#contacto">Contacto</a>
@@ -354,9 +451,10 @@
         <p class="eyebrow">La Habana, Cuba</p>
         <h1 id="titulo-principal">Asistencia técnica informática y telecomunicaciones para tu negocio</h1>
         <p class="lead">
-          REDVID brinda servicios de planificación, programación, instalación,
-          mantenimiento, recuperación y seguridad electrónica. Escríbenos por
-          WhatsApp y cuéntanos tu inquietud.
+          Prestar servicios de asistencia técnica asociados a la informática y las
+          telecomunicaciones, así como servicios de planificación y diseño de sistemas
+          informáticos, programación, instalación, mantenimiento, recuperación ante
+          desastres y seguridad electrónica.
         </p>
 
         <div class="actions">
@@ -393,36 +491,107 @@
 
       <div class="cards">
         <article class="card">
-          <h3>Asistencia técnica</h3>
-          <p>Servicios asociados a la informática y las telecomunicaciones.</p>
+          <div class="card-body">
+            <h3>Asistencia técnica</h3>
+            <p>Servicios asociados a la informática y las telecomunicaciones.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2"/>
+              <path d="M8 20h8M12 16v4"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Planificación y diseño</h3>
-          <p>Sistemas informáticos que integran equipos, programas y comunicaciones.</p>
+          <div class="card-body">
+            <h3>Planificación y diseño</h3>
+            <p>Sistemas informáticos que integran equipos, programas y comunicaciones.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Programación</h3>
-          <p>Desarrollo de actividades de programación informática.</p>
+          <div class="card-body">
+            <h3>Programación</h3>
+            <p>Desarrollo de actividades de programación informática.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Recuperación e instalación</h3>
-          <p>Recuperación ante desastres informáticos, configuración de PC e instalación de programas.</p>
+          <div class="card-body">
+            <h3>Recuperación e instalación</h3>
+            <p>Recuperación ante desastres informáticos, configuración de PC e instalación de programas.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
+              <path d="M21 3v5h-5"/>
+              <path d="M21 12a9 9 0 0 1-15 6.7L3 16"/>
+              <path d="M3 21v-5h5"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Gestión in situ</h3>
-          <p>Manejo de sistemas informáticos y procesamiento de datos en instalaciones del cliente.</p>
+          <div class="card-body">
+            <h3>Gestión in situ</h3>
+            <p>Manejo de sistemas informáticos y procesamiento de datos en instalaciones del cliente.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20V8l8-5 8 5v12"/>
+              <path d="M9 20v-6h6v6"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Reparación y mantenimiento</h3>
-          <p>Ordenadores, equipos periféricos y equipos de comunicaciones.</p>
+          <div class="card-body">
+            <h3>Reparación y mantenimiento</h3>
+            <p>Ordenadores, equipos periféricos y equipos de comunicaciones.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-2.4 2.6-2.6z"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Venta minorista</h3>
-          <p>Ordenadores, periféricos, programas y equipos de telecomunicaciones permitidos.</p>
+          <div class="card-body">
+            <h3>Venta minorista</h3>
+            <p>Ordenadores, periféricos, programas y equipos de telecomunicaciones permitidos.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="20" r="1.5"/>
+              <circle cx="17" cy="20" r="1.5"/>
+              <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/>
+            </svg>
+          </div>
         </article>
+
         <article class="card">
-          <h3>Seguridad electrónica</h3>
-          <p>Instalación y reparación de alarmas contra intrusos y circuitos cerrados de TV.</p>
+          <div class="card-body">
+            <h3>Seguridad electrónica</h3>
+            <p>Instalación y reparación de alarmas contra intrusos y circuitos cerrados de TV.</p>
+          </div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/>
+              <path d="M9.5 12.5l1.8 1.8 3.5-3.6"/>
+            </svg>
+          </div>
         </article>
       </div>
     </section>
@@ -464,35 +633,68 @@
             </p>
           </form>
         </div>
-
-        <aside class="contact-box" id="ubicacion" aria-labelledby="titulo-ubicacion">
-          <h3 id="titulo-ubicacion">Datos de contacto</h3>
-          <p><strong>REDVID</strong><br>Sociedad Unipersonal de Responsabilidad Limitada</p>
-          <address>
-            Plaza de la Revolución, La Habana, Cuba
-          </address>
-          <p style="margin-top:14px">
-            <a class="btn btn-wa" href="https://wa.me/5353828172?text=Hola%20REDVID%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">
-              Abrir WhatsApp
-            </a>
-          </p>
-          <p class="small">
-            Horario de atención: coordinado por WhatsApp.
-          </p>
-        </aside>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <p>© <span id="year"></span> REDVID. Todos los derechos reservados.</p>
-      <p>Asistencia técnica informática y telecomunicaciones en La Habana, Cuba.</p>
+  <footer id="ubicacion">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">REDVID</p>
+        <p class="small">Sociedad Unipersonal de Responsabilidad Limitada</p>
+        <address>
+          Calle 18 #273, apto 1, e/ Calle 17 y Calle 19<br>
+          Plaza de la Revolución, La Habana, Cuba
+        </address>
+        <p class="small">
+          Horario de atención: coordinado por WhatsApp.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer-title">Contacto</p>
+        <ul class="footer-contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+            <span>WhatsApp: <a href="https://wa.me/5353828172" target="_blank" rel="noopener">+53 53828172</a></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="M3 7l9 6 9-6"/>
+            </svg>
+            <span>Correo: <a href="mailto:redvid2023@gmail.com">redvid2023@gmail.com</a></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.9h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/>
+            </svg>
+            <span>Facebook: <a href="https://www.facebook.com/share/1AXCiTFNYe/" target="_blank" rel="noopener">REDVID</a></span>
+          </li>
+        </ul>
+
+        <a
+          class="btn btn-wa"
+          href="https://wa.me/5353828172?text=Hola%20REDVID%2C%20quiero%20informaci%C3%B3n."
+          target="_blank"
+          rel="noopener"
+        >
+          Abrir WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="small">© <span id="year"></span> REDVID. Todos los derechos reservados.</p>
+      <p class="small" style="margin:0">
+        Asistencia técnica informática y telecomunicaciones en La Habana, Cuba.
+      </p>
     </div>
   </footer>
 
   <script>
-    // REEMPLAZA por tu número real: 53 + número, solo dígitos.
     const WHATSAPP_NUMBER = "5353828172";
     const DEFAULT_TEXT = "Hola REDVID, quiero información sobre sus servicios.";
 
